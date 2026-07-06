@@ -1,0 +1,50 @@
+{
+  "sidebar": {
+    "groups": "Группы",
+    "plannedGroups": "Собирающиеся группы",
+    "profile": "Профиль"
+  },
+  "topbar": {
+    "search": "Поиск...",
+    "add": "+ Добавить",
+    "noNotifications": "Нет уведомлений"
+  },
+  "groups": {
+    "title": "Группы",
+    "tabActive": "Группы",
+    "tabArchive": "Архив",
+    "status": "Статус",
+    "name": "Название группы",
+    "course": "Курс",
+    "duration": "Продолжительность",
+    "time": "Время занятий",
+    "room": "Кабинет",
+    "teacher": "Учитель",
+    "students": "Студенты",
+    "active": "АКТИВЕН",
+    "archived": "АРХИВ",
+    "archive": "В архив",
+    "activate": "Активировать",
+    "months": "мес"
+  },
+  "modal": {
+    "addGroupTitle": "Добавить группу",
+    "cancel": "Отмена",
+    "save": "Сохранить",
+    "days": "дни"
+  },
+  "plannedGroups": {
+    "title": "Собирающиеся группы",
+    "empty": "Пока нет групп"
+  },
+  "profile": {
+    "title": "Профиль",
+    "teacherRole": "Учитель",
+    "personalInfo": "Личная информация",
+    "email": "Email",
+    "phone": "Номер телефона",
+    "address": "Адрес",
+    "registeredDate": "Дата регистрации",
+    "myGroups": "Группы"
+  }
+}

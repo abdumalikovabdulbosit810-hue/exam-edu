@@ -1,0 +1,50 @@
+{
+  "sidebar": {
+    "groups": "Groups",
+    "plannedGroups": "Collecting groups",
+    "profile": "Profile"
+  },
+  "topbar": {
+    "search": "Search...",
+    "add": "+ Add",
+    "noNotifications": "No notifications"
+  },
+  "groups": {
+    "title": "Groups",
+    "tabActive": "Groups",
+    "tabArchive": "Archive",
+    "status": "Status",
+    "name": "Group name",
+    "course": "Course",
+    "duration": "Duration",
+    "time": "Class time",
+    "room": "Room",
+    "teacher": "Teacher",
+    "students": "Students",
+    "active": "ACTIVE",
+    "archived": "ARCHIVED",
+    "archive": "Move to archive",
+    "activate": "Activate",
+    "months": "months"
+  },
+  "modal": {
+    "addGroupTitle": "Add group",
+    "cancel": "Cancel",
+    "save": "Save",
+    "days": "days"
+  },
+  "plannedGroups": {
+    "title": "Collecting groups",
+    "empty": "No groups yet"
+  },
+  "profile": {
+    "title": "Profile",
+    "teacherRole": "Teacher",
+    "personalInfo": "Personal information",
+    "email": "Email",
+    "phone": "Phone number",
+    "address": "Address",
+    "registeredDate": "Registration date",
+    "myGroups": "Groups"
+  }
+}

@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #6C5CE7;
+  --color-primaryHover: #5A4AD1;
+  --color-sidebarBg: #ffffff;
+  --color-sidebarBgDark: #1E1E2D;
+  --color-contentBg: #F8F9FA;
+  --color-contentBgDark: #151521;
+  --color-textDark: #1A1A1A;
+  --color-textLight: #F3F6F9;
+  --color-borderLight: #E2E8F0;
+  --color-borderDark: #2B2B40;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));

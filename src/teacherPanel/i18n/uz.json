@@ -1,0 +1,50 @@
+{
+  "sidebar": {
+    "groups": "Guruhlar",
+    "plannedGroups": "Yig'ilayotgan guruhlar",
+    "profile": "Profil"
+  },
+  "topbar": {
+    "search": "Qidirish...",
+    "add": "+ Qo'shish",
+    "noNotifications": "Bildirishnomalar yo'q"
+  },
+  "groups": {
+    "title": "Guruhlar",
+    "tabActive": "Guruhlar",
+    "tabArchive": "Arxiv",
+    "status": "Status",
+    "name": "Guruh nomi",
+    "course": "Kurs",
+    "duration": "Davomiyligi",
+    "time": "Dars vaqti",
+    "room": "Xona",
+    "teacher": "O'qituvchi",
+    "students": "Talabalar",
+    "active": "FAOL",
+    "archived": "ARXIV",
+    "archive": "Arxivga o'tkazish",
+    "activate": "Faollashtirish",
+    "months": "oy"
+  },
+  "modal": {
+    "addGroupTitle": "Guruh qo'shish",
+    "cancel": "Bekor qilish",
+    "save": "Saqlash",
+    "days": "kunlar"
+  },
+  "plannedGroups": {
+    "title": "Yig'ilayotgan guruhlar",
+    "empty": "Hozircha guruhlar yo'q"
+  },
+  "profile": {
+    "title": "Profil",
+    "teacherRole": "O'qituvchi",
+    "personalInfo": "Shaxsiy ma'lumotlar",
+    "email": "Email",
+    "phone": "Telefon raqam",
+    "address": "Manzil",
+    "registeredDate": "Ro'yxatdan o'tgan sana",
+    "myGroups": "Guruhlar"
+  }
+}
